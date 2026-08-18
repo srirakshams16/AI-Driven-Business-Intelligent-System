@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+
+models/*.pkl
+
+.DS_Store
+.env
+
+.streamlit/
+
+.ipynb_checkpoints/
+
+.idea/
+.vscode/
